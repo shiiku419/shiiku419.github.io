@@ -7,6 +7,16 @@ export interface NewsItem {
 // Migrated from the 16 legacy _news/announcement_*.md files, newest first.
 export const news: NewsItem[] = [
   {
+    date: "2026-12-08",
+    body: 'Paper "Hybrid Human–AI Societies Balance Creativity and Diversity" has been published in PNAS.',
+    link: { text: "PNAS", url: "https://www.pnas.org/doi/10.1073/pnas.2610278123" }
+  },
+  {
+    date: "2026-11-16",
+    body: 'Gave a talk at the first Asia-Pacific Cognitive Science Online Seminar. The title is "Hybrid Human–AI Societies Balance Creativity and Diversity".',
+    link: { text: "Asia-Pacific Cognitive Science Online Seminar", url: "https://sites.google.com/view/cogsci-asia-pacific-meetup/home" }
+  },
+  {
     date: "2026-11-01",
     body: "Received the JSAI Annual Conference Award for the oral presentation 「人とAIの共創社会における集団的創造性」 (Collective Creativity in Human–AI Co-Creative Societies) at JSAI 2026.",
     link: { text: "JSAI 2026", url: "https://www.ai-gakkai.or.jp/jsai2026/" }

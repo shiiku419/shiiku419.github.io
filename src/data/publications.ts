@@ -67,14 +67,16 @@ export const publications: Publication[] = [
       "Manuel Anglada-Tort",
       "Nori Jacoby"
     ],
-    venue: "Proceedings of the National Academy of Sciences (accepted)",
+    venue: "Proceedings of the National Academy of Sciences, 123(50), e2610278123",
     year: 2026,
     category: "journal",
     topics: [
       "collective-behavior",
       "llm"
     ],
-    links: {},
+    links: {
+      doi: "https://doi.org/10.1073/pnas.2610278123"
+    },
     selected: true
   },
   {
@@ -96,7 +98,24 @@ export const publications: Publication[] = [
     selected: true
   },
   {
-    id: "shiiku2026mb-27",
+    id: "shiiku2026apcogsci-27",
+    title: "Hybrid Human–AI Societies Balance Creativity and Diversity",
+    authors: [
+      "Shota Shiiku"
+    ],
+    venue: "Asia-Pacific Cognitive Science Online Seminar #1",
+    year: 2026,
+    category: "talk",
+    topics: [
+      "collective-behavior",
+      "llm"
+    ],
+    links: {
+      url: "https://sites.google.com/view/cogsci-asia-pacific-meetup/home"
+    }
+  },
+  {
+    id: "shiiku2026mb-28",
     title: "Collective Creativity in Human–AI Hybrid Societies",
     authors: [
       "Shota Shiiku",
@@ -390,7 +409,7 @@ export const publications: Publication[] = [
     selected: true
   },
   {
-    id: "shii2023reinforcement-28",
+    id: "shii2023reinforcement-29",
     title: "大規模言語モデルによる小集団の創発的意思決定過程の適応可能性の探究",
     authors: [
       "椎久翔太"
@@ -464,7 +483,7 @@ export const publications: Publication[] = [
     links: {}
   },
   {
-    id: "shii2023reinforcement-29",
+    id: "shii2023reinforcement-30",
     title: "小集団で個人の意向を反映する創発的意思決定過程の強化学習による検討",
     authors: [
       "椎久翔太"
@@ -512,7 +531,7 @@ export const publications: Publication[] = [
     links: {}
   },
   {
-    id: "shii2022ko-30",
+    id: "shii2022ko-31",
     title: "小集団での意思決定における個人の意向と行動のエージェントベースモデリングによる推定",
     authors: [
       "椎久翔太"
