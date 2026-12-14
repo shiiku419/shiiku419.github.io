@@ -80,7 +80,7 @@ export const publications: Publication[] = [
     selected: true
   },
   {
-    id: "shiiku2026hcii-24",
+    id: "shiiku2026hcii-25",
     title: "Trends and Visualization of Team Performance During Clutch Time in Japan's Professional B.League",
     authors: [
       "Shota Shiiku",
@@ -98,7 +98,7 @@ export const publications: Publication[] = [
     selected: true
   },
   {
-    id: "shiiku2026apcogsci-27",
+    id: "shiiku2026apcogsci-28",
     title: "Hybrid Human–AI Societies Balance Creativity and Diversity",
     authors: [
       "Shota Shiiku"
@@ -115,7 +115,7 @@ export const publications: Publication[] = [
     }
   },
   {
-    id: "shiiku2026mb-28",
+    id: "shiiku2026mb-29",
     title: "Collective Creativity in Human–AI Hybrid Societies",
     authors: [
       "Shota Shiiku",
@@ -206,7 +206,29 @@ export const publications: Publication[] = [
     links: {}
   },
   {
-    id: "shiiku2025dynamics-20",
+    id: "wang2025demonstratives-20",
+    title: "異文化コミュニケーションにおける指示詞の空間認識の違い",
+    authors: [
+      "王斌宇",
+      "市川雅也",
+      "椎久翔太",
+      "市川淳",
+      "前川知行",
+      "竹内勇剛"
+    ],
+    venue: "ヒューマンインタフェース学会論文誌, 27(3), 177-186",
+    year: 2025,
+    category: "journal",
+    topics: [
+      "collective-behavior",
+      "decision-making"
+    ],
+    links: {
+      doi: "https://doi.org/10.11184/his.27.3_177"
+    }
+  },
+  {
+    id: "shiiku2025dynamics-21",
     title: "Trends and Performance Visualization of Clutch Time in Japan's Professional B.League",
     authors: [
       "Shota Shiiku",
@@ -221,7 +243,7 @@ export const publications: Publication[] = [
     links: {}
   },
   {
-    id: "shiiku2025dynamics-21",
+    id: "shiiku2025dynamics-22",
     title: "The Dynamics of Collective Creativity in Human-AI Hybrid Societies",
     authors: [
       "Shota Shiiku",
@@ -240,7 +262,7 @@ export const publications: Publication[] = [
     selected: true
   },
   {
-    id: "shiiku2025jsftii-25",
+    id: "shiiku2025jsftii-26",
     title: "Leveraging Emergent Opinion Dynamics in Small-Group Decision-Making: A Simulation-Based Examination of Creativity and Satisfaction",
     authors: [
       "Shota Shiiku",
@@ -256,7 +278,7 @@ export const publications: Publication[] = [
     links: {}
   },
   {
-    id: "shiiku2025dynamicscollectivecreativityhumanai-26",
+    id: "shiiku2025dynamicscollectivecreativityhumanai-27",
     title: "The Dynamics of Collective Creativity in Human-AI Social Networks",
     authors: [
       "Shota Shiiku",
@@ -372,7 +394,7 @@ export const publications: Publication[] = [
     }
   },
   {
-    id: "shii2023reinforcement-22",
+    id: "shii2023reinforcement-23",
     title: "Exploring the Mutual Adaptation of Large Language Models and Emergent Decision-Making in Simulated Small Group Interactions",
     authors: [
       "Shota Shiiku",
@@ -391,7 +413,7 @@ export const publications: Publication[] = [
     selected: true
   },
   {
-    id: "shii2023reinforcement-23",
+    id: "shii2023reinforcement-24",
     title: "Reducing Discomfort by Integrating Unpleasant Environmental Sounds with Cognitive Sound Control",
     authors: [
       "Shota Shiiku",
@@ -409,7 +431,7 @@ export const publications: Publication[] = [
     selected: true
   },
   {
-    id: "shii2023reinforcement-29",
+    id: "shii2023reinforcement-30",
     title: "大規模言語モデルによる小集団の創発的意思決定過程の適応可能性の探究",
     authors: [
       "椎久翔太"
@@ -483,7 +505,7 @@ export const publications: Publication[] = [
     links: {}
   },
   {
-    id: "shii2023reinforcement-30",
+    id: "shii2023reinforcement-31",
     title: "小集団で個人の意向を反映する創発的意思決定過程の強化学習による検討",
     authors: [
       "椎久翔太"
@@ -531,7 +553,7 @@ export const publications: Publication[] = [
     links: {}
   },
   {
-    id: "shii2022ko-31",
+    id: "shii2022ko-32",
     title: "小集団での意思決定における個人の意向と行動のエージェントベースモデリングによる推定",
     authors: [
       "椎久翔太"
