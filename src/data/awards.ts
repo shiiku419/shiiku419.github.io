@@ -21,6 +21,11 @@ export const awards: Award[] = [
       "For 異文化コミュニケーションにおける指示詞の空間認識の違い (王斌宇, 市川雅也, 椎久翔太, 市川淳, 前川知行, 竹内勇剛), ヒューマンインタフェース学会論文誌 27(3)."
   },
   {
+    title: "Full Repayment Exemption for Particularly Outstanding Achievements (特に優れた業績による返還免除・全額免除)",
+    organization: "Japan Student Services Organization (JASSO)",
+    year: 2025
+  },
+  {
     title: "Interactive Presentation Award",
     organization: "Interaction 2024 (IPSJ Symposium)",
     year: 2024,
