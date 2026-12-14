@@ -27,6 +27,11 @@ export const news: NewsItem[] = [
     link: { text: "PNAS", url: "https://www.pnas.org/" }
   },
   {
+    date: "2026-03-11",
+    body: "論文「異文化コミュニケーションにおける指示詞の空間認識の違い」（ヒューマンインタフェース学会論文誌 27巻3号）が第26回ヒューマンインタフェース学会論文賞を受賞しました．",
+    link: { text: "静岡大学 情報学部", url: "https://www.inf.shizuoka.ac.jp/news/5118/" }
+  },
+  {
     date: "2025-09-14",
     body: 'Oral presentation at 15th International Symposium on Computer Science in Sport (IACSS 2025). The title is "Trends and Performance Visualization of Clutch Time in Japan\'s Professional B.League".',
     link: { text: "IACSS 2025", url: "https://iacssconference.org/#/2025" }
